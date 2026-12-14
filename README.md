@@ -1,6 +1,40 @@
-# Hi, I'm Priyavart Jakhar 👋
+<h1 align="center">Hi 👋, I'm Priyavart Jakhar</h1>
+<h3 align="center">Full-Stack & Frontend Developer building web applications, interactive UIs, and AI-powered tools</h3>
 
-Welcome to my GitHub profile! Here are my projects organized by category.
+<p align="center">
+  <a href="https://www.linkedin.com/in/priyavartjakhar" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/pv.jakhar" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:23f2005399@ds.study.iitm.ac.in">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+---
+
+- 💻 Building full-stack web apps with **React**, **Vue.js**, **Flask**, and **Python**
+- 🏢 Designed & deployed **alt.f Coworking** web experiences (workspace solutions, timelines, cost calculator, and HTML mail templates)
+- 📫 Reach me at **23f2005399@ds.study.iitm.ac.in**
+
+---
+
+### 🛠️ Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vue,js,html,css,python,flask,redis,docker,git,github,vercel,vscode" alt="Tech Stack" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=priyavartjakhar&show_icons=true&theme=tokyonight&hide_border=true" alt="Priyavart Jakhar's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyavartjakhar&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
+</p>
 
 ---
 
