@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Priyavart Jakhar</h1>
-<h3 align="center">Full-Stack & Frontend Developer building web applications, interactive UIs, and AI-powered tools</h3>
+<h3 align="center">Full-Stack Developer building web applications, interactive UIs, and AI-powered tools</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/priyavartjakhar" target="_blank">
@@ -8,7 +8,7 @@
   <a href="https://instagram.com/pv.jakhar" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="mailto:23f2005399@ds.study.iitm.ac.in">
+  <a href="mailto:jakharpriyavart@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -17,7 +17,7 @@
 
 - 💻 Building full-stack web apps with **React**, **Vue.js**, **Flask**, and **Python**
 - 🏢 Designed & deployed **alt.f Coworking** web experiences (workspace solutions, timelines, cost calculator, and HTML mail templates)
-- 📫 Reach me at **23f2005399@ds.study.iitm.ac.in**
+- 📫 Reach me at **jakharpriyavart@gmail.com**
 
 ---
 
@@ -29,12 +29,12 @@
 
 ---
 
-### 📊 GitHub Stats
+## 💻 Full-Stack & Web Applications
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyavartjakhar&show_icons=true&theme=tokyonight&hide_border=true" alt="Priyavart Jakhar's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyavartjakhar&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
-</p>
+- **[TrailSync-Trekking-Management-Application](https://github.com/priyavartjakhar/TrailSync-Trekking-Management-Application)** — Multi-role trekking & expedition management platform (Vue.js, Flask, Redis, Celery, Docker).
+- **[CareSync-hospital-management-system](https://github.com/priyavartjakhar/CareSync-hospital-management-system)** — Hospital Management System (HMS) with role-based access for Admins, Doctors, and Patients.
+- **[Plaxeron-Placement-portal-web-application](https://github.com/priyavartjakhar/Plaxeron-Placement-portal-web-application)** — Placement portal web application for institutes, students, and companies.
+- **[portfolio](https://github.com/priyavartjakhar/portfolio)** — Personal portfolio website.
 
 ---
 
@@ -50,15 +50,6 @@
 | [alt.f_timeline](https://github.com/priyavartjakhar/alt.f_timeline) | Interactive company timeline & milestones | [Live](https://altf-timeline.vercel.app) |
 | [alt.f_cost_calculator](https://github.com/priyavartjakhar/alt.f_cost_calculator) | Workspace cost calculator | [Live](https://altf-cost-calculator.vercel.app) |
 | [mail_templates_alt.f](https://github.com/priyavartjakhar/mail_templates_alt.f) | Responsive HTML email templates | [Live](https://mail-templates-altf.vercel.app) |
-
----
-
-## 💻 Full-Stack & Web Applications
-
-- **[CareSync-hospital-management-system](https://github.com/priyavartjakhar/CareSync-hospital-management-system)** — Hospital Management System (HMS) with role-based access for Admins, Doctors, and Patients.
-- **[TrailSync-Trekking-Management-Application](https://github.com/priyavartjakhar/TrailSync-Trekking-Management-Application)** — Multi-role trekking & expedition management platform (Vue.js, Flask, Redis, Celery, Docker).
-- **[Plaxeron-Placement-portal-web-application](https://github.com/priyavartjakhar/Plaxeron-Placement-portal-web-application)** — Placement portal web application for institutes, students, and companies.
-- **[portfolio](https://github.com/priyavartjakhar/portfolio)** — Personal portfolio website.
 
 ---
 
