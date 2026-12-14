@@ -31,10 +31,12 @@
 
 ## 💻 Full-Stack & Web Applications
 
-- **[TrailSync-Trekking-Management-Application](https://github.com/priyavartjakhar/TrailSync-Trekking-Management-Application)** — Multi-role trekking & expedition management platform (Vue.js, Flask, Redis, Celery, Docker).
-- **[CareSync-hospital-management-system](https://github.com/priyavartjakhar/CareSync-hospital-management-system)** — Hospital Management System (HMS) with role-based access for Admins, Doctors, and Patients.
-- **[Plaxeron-Placement-portal-web-application](https://github.com/priyavartjakhar/Plaxeron-Placement-portal-web-application)** — Placement portal web application for institutes, students, and companies.
-- **[portfolio](https://github.com/priyavartjakhar/portfolio)** — Personal portfolio website.
+| Project | Description | Live Demo |
+| :--- | :--- | :--- |
+| [TrailSync-Trekking-Management-Application](https://github.com/priyavartjakhar/TrailSync-Trekking-Management-Application) | Multi-role trekking & expedition management platform (Vue.js, Flask, Redis, Celery, Docker) | [Live](https://priyavartjakhar-trailsync.hf.space) |
+| [CareSync-hospital-management-system](https://github.com/priyavartjakhar/CareSync-hospital-management-system) | Hospital Management System (HMS) with role-based access for Admins, Doctors, and Patients | [Live](https://caresync-five-phi.vercel.app) |
+| [Plaxeron-Placement-portal-web-application](https://github.com/priyavartjakhar/Plaxeron-Placement-portal-web-application) | Placement portal web application for institutes, students, and companies | [Live](http://priyavartjakhar.pythonanywhere.com) |
+| [portfolio](https://github.com/priyavartjakhar/portfolio) | Personal portfolio website | [Live](https://priyavartjakhar.github.io/portfolio/) |
 
 ---
 
